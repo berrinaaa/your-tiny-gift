@@ -488,7 +488,7 @@ body {
   left: 50%;
   bottom: 12px;
   width: 90%;
-  height: 95%;
+  height: 100%;
   background: linear-gradient(165deg, #fbf7f0 0%, #f1eadf 100%);
   border: 1px solid rgba(214, 203, 186, 0.75);
   box-shadow: 0 8px 22px rgba(62, 79, 97, 0.14);
@@ -509,8 +509,8 @@ body {
 .envelope.open .letter-sheet {
   opacity: 1;
   pointer-events: auto;
-  height: clamp(250px, 52dvh, 290px);
-  transform: translateX(-50%) translateY(clamp(-105px, -16dvh, -75px));
+  height: clamp(300px, 52dvh, 390px);
+  transform: translateX(-50%) translateY(clamp(-90px, -16dvh, -75px));
   cursor: default;
 }
 
