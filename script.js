@@ -56,15 +56,15 @@ const musicIcon = document.getElementById('music-icon');
 // ===== DATA FOTO POLAROID (Ganti sesuai fotomu) =====
 const MEMORIES_DATA = [
   {
-    img: 'assets/image/1.jpeg',
+    img: 'assets/image/1.JPEG',
     desc: 'yey jacob’s birthday :p',
   },
   {
-    img: 'assets/image/2.png',
+    img: 'assets/image/2.PNG',
     desc: 'art birthdayy?!?!',
   },
   {
-    img: 'assets/image/3.png',
+    img: 'assets/image/3.PNG',
     desc: 'handmade flowers 🥀🥀',
   }
 ];
